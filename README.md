@@ -1,5 +1,6 @@
 # ML-CAT
-This code implements the ML-CAT model used in:
+This code implements the ML-CAT model used in:    
+
 **Title:** ML-CAT: Machine Learning–Based Computerized Adaptive Test  
 **Authors:** Diana Saker, Haya Salameh, Hila Gendler-Shalev, and Hagit Hel-Or  
 
